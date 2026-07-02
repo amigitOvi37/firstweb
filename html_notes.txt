@@ -1,2 +1,0 @@
-<strong>, <aside>, <article>, <hr>, target="_blank", 
-email_with_anchor_tag, <small>, <audio>, <video>, 
